@@ -1,4 +1,4 @@
-# Ruslan
+# RusSun
 Thank's to me as a author
 
 I don’t have PayPal. So I use a regular Visa card.
